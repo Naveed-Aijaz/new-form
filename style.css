@@ -1,0 +1,100 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: monospace;
+background-image: url(./premium_photo-1720192861639-1524439fc166\ \(1\).jfif);
+background-repeat: no-repeat ;
+background-size: cover;
+background-position: center center;
+ background: lightcyan;
+  
+ 
+  
+
+}
+
+.userAvater{
+
+width: 120px;
+height: 120px;
+margin: 15px 0;
+
+
+}
+.Avaterparent{
+
+    text-align: center;
+}
+
+.formcontainer{
+/* 
+width: 60%;
+margin: 50px auto;
+padding: 18px; */
+ box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border: none;
+    border-radius: 16px;
+    background-color: rgb(142, 189, 205);
+    width: 50px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+}
+.head{
+/* 
+border: 1px solid red; */
+text-align: center;
+font-size: 32px;
+text-transform: uppercase;
+
+}
+.inputcontainer{
+margin-top: 30px;
+}
+
+.inputcontainer input{
+display: block;
+width: 100%;
+margin: 10px 0;
+outline: none;
+padding: 16px;
+border: 1px solid grey;
+border-radius: 8px;
+font-size: 24px;
+
+}
+.inputcontainer button{
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color:#2176FF ;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin: 20px 0px;
+
+}
+body{
+    background-image: url(./abstract-3304213_640.webp);
+
+width: 50%;
+margin-left: auto;
+margin-right: auto
+
+}
+
+html{
+
+/* background-image: url(./feather-4431599_1280.jpg); */
+/* background-image: url(./responsive\ contact\ form\ html\ css.jpg); */
+/* background-image: url(./delicate-pink-flowers-soft-background-form-serene-elegant-visual-display-image-384529409.webp); */
+background-image: url(./school-supplies-back-to-school-design-elements-photo.jpg);
+background-repeat: no-repeat;
+background-position: center center;
+background-size: cover;
+
+}
